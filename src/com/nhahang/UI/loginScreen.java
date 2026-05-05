@@ -1,8 +1,5 @@
 package com.nhahang.UI;
 
-import com.nhahang.DAO.NhanVienDAO;
-import com.nhahang.doiTuong.NhanVien;
-
 import javax.swing.*;
 import java.awt.*;
 import java.awt.event.ActionListener;

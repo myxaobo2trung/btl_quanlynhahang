@@ -7,7 +7,7 @@ import com.nhahang.DAO.ChiTietHoaDonDAO;
 import com.nhahang.DAO.HoaDonDAO;
 import com.nhahang.DAO.MonAnDao;
 import com.nhahang.UI.nhanVienUI.ChiTietBanPanel;
-import com.nhahang.doiTuong.*;
+import com.nhahang.Model.*;
 import com.nhahang.utils.AppNavigator;
 import com.nhahang.utils.Session;
 

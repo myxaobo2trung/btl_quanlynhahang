@@ -4,7 +4,7 @@ import com.nhahang.DAO.BanDAO;
 import com.nhahang.UI.nhanVienUI.DanhSachBanPanel;
 // Import formQuanLyban của bạn vào đây
 import com.nhahang.UI.quanLyUI.DanhSachBanPanelQL;
-import com.nhahang.doiTuong.BanAn;
+import com.nhahang.Model.BanAn;
 import com.nhahang.utils.AppNavigator;
 import com.nhahang.utils.Session;
 

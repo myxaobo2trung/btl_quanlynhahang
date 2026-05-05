@@ -1,6 +1,6 @@
 package com.nhahang.DAO;
 
-import com.nhahang.doiTuong.HoaDon;
+import com.nhahang.Model.HoaDon;
 import com.nhahang.utils.ConnectDB;
 
 import java.sql.*;

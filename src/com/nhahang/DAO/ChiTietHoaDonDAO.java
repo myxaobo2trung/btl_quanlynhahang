@@ -1,6 +1,6 @@
 package com.nhahang.DAO;
 
-import com.nhahang.doiTuong.ChiTietHoaDon;
+import com.nhahang.Model.ChiTietHoaDon;
 import com.nhahang.utils.ConnectDB;
 import java.sql.Connection;
 import java.sql.PreparedStatement;

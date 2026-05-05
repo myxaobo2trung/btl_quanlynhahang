@@ -5,7 +5,7 @@ import java.awt.*;
 import java.util.ArrayList;
 import java.util.List;
 
-import com.nhahang.doiTuong.BanAn;
+import com.nhahang.Model.BanAn;
 // panel để hiển thị danh sách bàn
 public class DanhSachBanPanel extends JPanel {
     // mảng chứa danh sách bàn

@@ -1,6 +1,6 @@
 package com.nhahang.UI.quanLyUI;
 
-import com.nhahang.doiTuong.NhanVien;
+import com.nhahang.Model.NhanVien;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 import java.awt.*;

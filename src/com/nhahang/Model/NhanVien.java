@@ -1,4 +1,4 @@
-package com.nhahang.doiTuong;
+package com.nhahang.Model;
 
 public class NhanVien {
     private int maNV;

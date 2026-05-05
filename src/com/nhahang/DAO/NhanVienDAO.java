@@ -1,9 +1,8 @@
 package com.nhahang.DAO;
 
-import com.nhahang.doiTuong.NhanVien;
+import com.nhahang.Model.NhanVien;
 import com.nhahang.utils.ConnectDB;
 
-import java.security.cert.PKIXReason;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;

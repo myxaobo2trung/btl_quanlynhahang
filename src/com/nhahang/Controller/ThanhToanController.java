@@ -3,11 +3,9 @@ package com.nhahang.Controller;
 import com.nhahang.UI.nhanVienUI.ThanhToanPanel;
 import com.nhahang.DAO.BanDAO;
 import com.nhahang.DAO.HoaDonDAO;
-import com.nhahang.doiTuong.BanAn;
 import com.nhahang.utils.AppNavigator;
 
 import javax.swing.*;
-import java.awt.*;
 
 public class ThanhToanController {
     private ThanhToanPanel view;

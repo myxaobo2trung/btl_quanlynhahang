@@ -2,7 +2,7 @@ package com.nhahang.Controller;
 
 import com.nhahang.UI.quanLyUI.FormThemSuaMonPanel;
 import com.nhahang.DAO.MonAnDao;
-import com.nhahang.doiTuong.MonAn;
+import com.nhahang.Model.MonAn;
 import com.nhahang.utils.AppNavigator;
 
 import javax.swing.JOptionPane;

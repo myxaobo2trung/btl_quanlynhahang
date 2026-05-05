@@ -1,7 +1,7 @@
 package com.nhahang.DAO;
 
 
-import com.nhahang.doiTuong.MonAn;
+import com.nhahang.Model.MonAn;
 import com.nhahang.utils.ConnectDB; // Class kết nối DB bạn vừa tạo
 
 import java.sql.Connection;

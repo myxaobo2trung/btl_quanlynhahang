@@ -1,10 +1,9 @@
 package com.nhahang.Controller;
 
 
-import com.nhahang.UI.quanLyUI.FormThemSuaNhanVienPanel;
 import com.nhahang.UI.quanLyUI.ThemSuaNhanVienPanel;
 import com.nhahang.DAO.NhanVienDAO; // Chú ý: Import đúng tên class DAO của bạn
-import com.nhahang.doiTuong.NhanVien; // Chú ý: Import đúng tên class Model của bạn
+import com.nhahang.Model.NhanVien; // Chú ý: Import đúng tên class Model của bạn
 import com.nhahang.utils.AppNavigator;
 import javax.swing.*;
 import java.util.List;

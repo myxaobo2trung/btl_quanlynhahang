@@ -3,7 +3,7 @@ package com.nhahang.Controller;
 
 import com.nhahang.DAO.NhanVienDAO;
 import com.nhahang.UI.loginScreen;
-import com.nhahang.doiTuong.NhanVien;
+import com.nhahang.Model.NhanVien;
 import com.nhahang.utils.AppNavigator;
 import com.nhahang.utils.Session;
 
