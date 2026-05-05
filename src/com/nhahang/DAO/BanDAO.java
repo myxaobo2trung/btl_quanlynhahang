@@ -1,6 +1,6 @@
 package com.nhahang.DAO;
 
-import com.nhahang.Model.BanAn; // Giả sử bạn đã có class Model Ban
+import com.nhahang.Model.BanAn;
 import com.nhahang.utils.ConnectDB;
 
 import java.sql.Connection;

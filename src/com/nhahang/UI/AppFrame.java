@@ -55,6 +55,7 @@ public class AppFrame extends JFrame {
         cardContainer.add(quanLyView, "quan ly screen");
         //màn hình danh sách bàn bên phía quản lý
         qlCtrl.setDsBanCtrl(dsBanCtrl);
+        qlCtrl.setLoginCtrl(loginCtrl);
         // thêm sửa món
         ThemSuaMonPanel themSuaMonView = new ThemSuaMonPanel();
         FormThemSuaMonPanel formThemSuaMonView = new FormThemSuaMonPanel();
